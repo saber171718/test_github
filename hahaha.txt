@@ -1,0 +1,2 @@
+touch hahaha.txt
+echo "This is a test for github repository" > hahaha.txt
